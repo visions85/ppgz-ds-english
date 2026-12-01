@@ -59,6 +59,14 @@ On some systems the output's checksum can differ from the reference build
 versions pack the same data differently. The script verifies the unpacked
 contents either way and says so.
 
+## About this translation
+
+This translation was made with AI: the Japanese text was translated, and the
+graphics re-lettered, by an AI model (Anthropic's Claude), working under human
+direction and with human testing. It has not been reviewed by a native
+Japanese speaker, so some lines may be loose or wrong; corrections are
+welcome.
+
 ## What is translated
 
 - All system and board-game messages, and the dialogue of all four stories
