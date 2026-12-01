@@ -70,14 +70,10 @@ contents either way and says so.
 - In DS Download Play, the guest console runs an untouched program, so a
   guest sees Japanese text there. (That program is signed; changing it
   would stop it loading on real hardware.)
-- Tested only in an emulator (DeSmuME), through the title, menus, a story
-  introduction, board-game turns and the start of several minigames.
-  Party mode, the training menu, most minigames and the endings have not
-  been played through.
-- Real hardware: on a DSi running TWiLight Menu++ (nds-bootstrap), the game
-  shows a white screen at boot. The untranslated Japanese original does
-  exactly the same there, so this is a loader compatibility issue with the
-  game, not something the patch causes.
+- Tested in an emulator (DeSmuME) through the title, menus, a story
+  introduction, board-game turns and the start of several minigames, and
+  boots on a DSi with TWiLight Menu++. Party mode, the training menu, most
+  minigames and the endings have not been played through.
 
 Found something untranslated or broken, or tried it on a flashcart or
 another setup? Please [open an issue](../../issues).
