@@ -8,8 +8,15 @@ your own copy of the original game.
 
 ## Download
 
-Get `ppgz-en-v1.1.zip` from the [latest release](../../releases/latest). It
-holds the patch, the script that applies it, and a plain-text README.
+From the [latest release](../../releases/latest), pick either:
+
+- **`ppgz-en-v1.1.bps`** (5 MB): a standard BPS patch for any BPS patcher,
+  such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in
+  your browser, or Floating IPS.
+- **`ppgz-en-v1.1.zip`** (0.3 MB): a much smaller patch with a Python script
+  that applies it, plus a plain-text README.
+
+Both give the same English ROM (SHA-1 `36fba2acb2d3bf277098f7f41375e8f4cad6fb85`).
 
 ## What you need
 
@@ -23,9 +30,15 @@ holds the patch, the script that applies it, and a plain-text README.
   | MD5 | `782f68c865db471b918f3cf7efdae2c0` |
   | SHA-1 | `1cd2fdf0daf85c2aa0e0613a96a5168404652080` |
 
-- Python 3 (any recent version; nothing else to install).
+- A BPS patcher, or Python 3 for the small patch (any recent version;
+  nothing else to install).
 
 ## How to apply
+
+**BPS:** open the original ROM and `ppgz-en-v1.1.bps` in your patcher and
+save the result.
+
+**Python:**
 
 ```bash
 python3 apply_ppgz_patch.py "original.nds" ppgz-en-v1.1.patch "english.nds"
@@ -35,9 +48,9 @@ The script checks that the ROM is the right one, applies the changes, and
 verifies every changed file before writing the result. It never modifies
 the original file.
 
-**Why a script instead of a .bps/.xdelta patch?** The game keeps its
+**Why a script as well as the .bps?** The game keeps its
 graphics in compressed archives, and changing one picture changes the whole
-compressed archive. A standard binary patch would be several megabytes,
+compressed archive. The .bps is therefore several megabytes,
 made mostly of the game's own artwork. This patch stores only the bytes
 that change once the archives are unpacked.
 
